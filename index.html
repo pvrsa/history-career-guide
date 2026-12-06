@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Career &amp; Opportunity Guide: History, Archaeology &amp; Research</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #faf7f2;
+      --surface: #ffffff;
+      --surface-alt: #f3ede2;
+      --ink: #1c1b18;
+      --muted: #5c574e;
+      --border: #e5dccb;
+      --accent: #b45309;
+      --accent-soft: #fef3c7;
+      --teal: #0f766e;
+      --teal-soft: #ccfbf1;
+      --rose: #be123c;
+      --rose-soft: #ffe4e6;
+      --shadow: 0 4px 20px rgba(28, 27, 24, 0.05);
+      --radius: 14px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    a:hover { text-decoration: underline; }
+
+    .container {
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    /* Sticky Nav */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(250, 247, 242, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 0;
+      overflow-x: auto;
+    }
+    .brand {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-size: 1.25rem;
+      color: var(--ink);
+      white-space: nowrap;
+      font-weight: 400;
+    }
+    .nav-links {
+      display: flex;
+      gap: 8px;
+      flex-wrap: nowrap;
+    }
+    .nav-links a {
+      color: var(--muted);
+      font-size: 0.84rem;
+      padding: 6px 11px;
+      border-radius: 999px;
+      white-space: nowrap;
+      transition: background 0.15s, color 0.15s;
+    }
+    .nav-links a:hover {
+      background: var(--surface-alt);
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 40px 0 28px;
+      border-bottom: 1px solid var(--border);
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-weight: 400;
+      font-size: clamp(2.1rem, 4.5vw, 3.2rem);
+      line-height: 1.12;
+      margin: 0 0 12px;
+      letter-spacing: -0.01em;
+    }
+    .subtitle {
+      font-size: 1.03rem;
+      color: var(--muted);
+      max-width: 720px;
+      margin: 0 0 22px;
+    }
+
+    /* Search & Urgent Bar */
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      margin-top: 8px;
+    }
+    .search-wrap {
+      position: relative;
+      flex: 1 1 280px;
+      max-width: 440px;
+    }
+    .search-wrap input {
+      width: 100%;
+      padding: 11px 14px 11px 38px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--surface);
+      font-family: inherit;
+      font-size: 0.92rem;
+      color: var(--ink);
+      outline: none;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+    .search-wrap input:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(180, 83, 9, 0.12);
+    }
+    .search-icon {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--muted);
+      font-size: 0.95rem;
+      pointer-events: none;
+    }
+    .urgent-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .urgent-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 8px 12px;
+      border-radius: 10px;
+      background: var(--rose-soft);
+      color: var(--rose);
+      border: 1px solid rgba(190, 18, 60, 0.18);
+    }
+
+    /* Sections */
+    section {
+      padding: 36px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    section:last-of-type { border-bottom: none; }
+
+    .section-head {
+      margin-bottom: 20px;
+    }
+    .section-num {
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--teal);
+      margin-bottom: 4px;
+    }
+    h2 {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-weight: 400;
+      font-size: clamp(1.65rem, 3vw, 2.2rem);
+      margin: 0 0 6px;
+      line-height: 1.2;
+    }
+    .section-desc {
+      color: var(--muted);
+      margin: 0;
+      font-size: 0.95rem;
+    }
+
+    /* Track Tabs */
+    .track-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 26px 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px dashed var(--border);
+    }
+    .track-header h3 {
+      margin: 0;
+      font-size: 1.12rem;
+      font-weight: 700;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--surface-alt);
+      color: var(--muted);
+    }
+    .badge-teal { background: var(--teal-soft); color: var(--teal); }
+    .badge-amber { background: var(--accent-soft); color: var(--accent); }
+    .badge-rose { background: var(--rose-soft); color: var(--rose); }
+
+    /* Cards Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: transform 0.15s, border-color 0.15s;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      border-color: #d4c5ab;
+    }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+    }
+    .card h4 {
+      margin: 0;
+      font-size: 1.02rem;
+      font-weight: 700;
+      line-height: 1.35;
+    }
+    .card p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .card ul {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 0.89rem;
+      color: var(--ink);
+    }
+    .card li { margin-bottom: 5px; }
+    .card li:last-child { margin-bottom: 0; }
+
+    .caveat {
+      font-size: 0.84rem;
+      background: var(--surface-alt);
+      padding: 9px 12px;
+      border-radius: 9px;
+      border-left: 3px solid var(--accent);
+      color: var(--ink);
+    }
+
+    /* Bookmark Grid */
+    .link-group {
+      margin-bottom: 20px;
+    }
+    .link-group h4 {
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin: 0 0 10px;
+    }
+    .link-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(225px, 1fr));
+      gap: 10px;
+    }
+    .link-tile {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 12px 14px;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .link-tile:hover {
+      border-color: var(--accent);
+      background: #fffdf9;
+      text-decoration: none;
+    }
+    .link-tile .name {
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: var(--ink);
+      margin-bottom: 2px;
+    }
+    .link-tile .note {
+      font-size: 0.79rem;
+      color: var(--muted);
+    }
+    .link-tile .domain {
+      font-size: 0.76rem;
+      color: var(--accent);
+      margin-top: 6px;
+      font-weight: 600;
+    }
+
+    /* Calendar + Checklist */
+    .split {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 18px;
+    }
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+    .panel h3 {
+      margin: 0 0 14px;
+      font-size: 1.05rem;
+      font-weight: 700;
+    }
+    .timeline-item {
+      display: flex;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--surface-alt);
+      font-size: 0.9rem;
+    }
+    .timeline-item:last-child { border-bottom: none; }
+    .date-tag {
+      flex: 0 0 112px;
+      font-weight: 700;
+      font-size: 0.82rem;
+      color: var(--accent);
+    }
+
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 9px 10px;
+      border-radius: 9px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: background 0.12s;
+    }
+    .check-item:hover { background: var(--surface-alt); }
+    .check-item input {
+      margin-top: 4px;
+      accent-color: var(--teal);
+      width: 16px;
+      height: 16px;
+      cursor: pointer;
+    }
+    .check-item.done span {
+      text-decoration: line-through;
+      color: var(--muted);
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 8px;
+    }
+    .chip {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.76rem;
+      background: var(--surface-alt);
+      padding: 4px 8px;
+      border-radius: 6px;
+      color: var(--ink);
+    }
+
+    /* Job Lead Cards */
+    .job-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      box-shadow: var(--shadow);
+    }
+    .job-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+    .apply-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background: var(--ink);
+      color: #ffffff;
+      padding: 8px 13px;
+      border-radius: 8px;
+      font-size: 0.83rem;
+      font-weight: 600;
+      width: fit-content;
+    }
+    .apply-btn:hover {
+      background: var(--accent);
+      text-decoration: none;
+    }
+
+    .hidden-by-filter { display: none !important; }
+
+    footer {
+      text-align: center;
+      padding: 28px 18px 42px;
+      color: var(--muted);
+      font-size: 0.84rem;
+      border-top: 1px solid var(--border);
+    }
+
+    @media (max-width: 600px) {
+      .hero { padding: 28px 0 22px; }
+      section { padding: 28px 0; }
+      .date-tag { flex: 0 0 92px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">History &amp; Archaeology Guide</div>
+      <nav class="nav-links">
+        <a href="#opportunities">Opportunities</a>
+        <a href="#hyderabad">Hyderabad</a>
+        <a href="#websites">Websites</a>
+        <a href="#routine">Deadlines &amp; Routine</a>
+        <a href="#leads">Live Leads</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="eyebrow">MA History · BA History &amp; Economics · Hyderabad</div>
+      <h1>Career &amp; Opportunity Guide:<br />History, Archaeology &amp; Research</h1>
+      <p class="subtitle">
+        Curated for an MA History graduate in Hyderabad preparing for a research fellowship—focused on <strong>long-term stability, meaningful work</strong>, and practical options you can pursue right now.
+      </p>
+
+      <div class="toolbar">
+        <div class="search-wrap">
+          <span class="search-icon">&#128269;</span>
+          <input id="filterInput" type="search" placeholder="Filter by keyword (e.g. Hyderabad, Remote, BLISc, ₹, NGO, QGIS)..." aria-label="Filter opportunities" />
+        </div>
+        <div class="urgent-strip">
+          <span class="urgent-pill">Open Now: IGNOU BLIS — Dec 31, 2026</span>
+          <span class="urgent-pill">Open Now: IFA AMP — Jan 8, 2027</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 1 -->
+    <section id="opportunities">
+      <div class="section-head">
+        <div class="section-num">Section 01</div>
+        <h2>Career Opportunities (Prioritized for Stability)</h2>
+        <p class="section-desc">Structured paths from immediate salaried &amp; remote roles to core archaeology, museum, and academic tracks.</p>
+      </div>
+
+      <!-- Track A -->
+      <div class="track-header">
+        <h3>Track A: Stable Roles in Libraries, Publishing, EdTech &amp; Research</h3>
+        <span class="badge badge-teal">Highest Stability</span>
+      </div>
+      <div class="grid">
+        <article class="card searchable">
+          <div class="card-top">
+            <h4>1. Library &amp; Archival Track (MA + 1-Year BLISc)</h4>
+            <span class="badge badge-rose">Dec 31 Deadline</span>
+          </div>
+          <p>Qualifies for <strong>Librarian, Assistant Librarian, Archivist, and Documentation Officer</strong> roles (with optional 1-year MLISc later).</p>
+          <ul>
+            <li><strong>IGNOU (Distance / Online):</strong> Jan 2027 session open until <strong>Dec 31, 2026</strong> (<a href="https://ignouadmission.samarth.edu.in" target="_blank" rel="noopener">Samarth portal</a>; next cycle July). 50% in graduation (45% reserved). Fee <strong>~₹9,000</strong> ODL / <strong>~₹8,500</strong> online. <em>Keeps student-internship eligibility active.</em></li>
+            <li><strong>BRAOU, Hyderabad (Distance):</strong> 1-year semester program; 50–55% in graduation; <strong>~₹5,300</strong> total fee.</li>
+            <li><strong>Osmania University:</strong> Regular campus-based mode.</li>
+            <li><strong>Jobs:</strong> Private/International schools, junior colleges &amp; private universities in Hyderabad (calm, predictable daytime hours); museums/archives; govt libraries (KVS, NVS, CSIR/DRDO/ICAR, PSCs).</li>
+          </ul>
+        </article>
+
+        <article class="card searchable">
+          <div class="card-top">
+            <h4>2. Full-Time Academic Copyediting &amp; Publishing</h4>
+            <span class="badge badge-teal">No Extra Diploma</span>
+          </div>
+          <p>Checking journal articles, books, and manuscripts for grammar, citations, bibliographies, and formatting (<strong>Chicago / APA</strong>, <strong>MS Word Track Changes</strong>).</p>
+          <ul>
+            <li><strong>Straive:</strong> ₹3.0–3.5 LPA</li>
+            <li><strong>Newgen KnowledgeWorks:</strong> ₹3.0–3.6 LPA</li>
+            <li><strong>Cactus Communications:</strong> ₹3.0–4.2 LPA full-time (~₹3.25 LPA avg) or per-word remote contractual</li>
+            <li><strong>Other major employers:</strong> Exeter Premedia, Crimson Interactive, Sage, Wiley, Taylor &amp; Francis, Oxford University Press India, Springer Nature (many offer remote/hybrid roles).</li>
+          </ul>
+        </article>
+
+        <article class="card searchable">
+          <div class="card-top">
+            <h4>3. Full-Time EdTech / Institutional Content</h4>
+            <span class="badge badge-teal">No Extra Diploma</span>
+          </div>
+          <p>Writing History &amp; Economics modules, building UPSC/State PSC/CUET/school test banks, and verifying academic accuracy.</p>
+          <ul>
+            <li><strong>Compensation:</strong> ~₹3–6 LPA entry level (salaried, not ad-hoc gig work).</li>
+            <li><strong>Hiring:</strong> Usually via a written sample test, and directly reinforces fellowship exam prep.</li>
+          </ul>
+        </article>
+
+        <article class="card searchable">
+          <div class="card-top">
+            <h4>4. University &amp; Institutional Project Assistantships</h4>
+            <span class="badge badge-amber">₹20k–₹37k/mo</span>
+          </div>
+          <p>6–24 month contractual posts under <strong>ICSSR</strong>, <strong>ICHR</strong>, or <strong>Ministry of Culture</strong> grants (literature reviews, archival verification, cataloging, report drafting).</p>
+          <ul>
+            <li><strong>Typical ICSSR pay:</strong> ~₹37,000/month (Research Assistant) &amp; ~₹20,000/month (Field Investigator).</li>
+            <li><strong>Hyderabad campuses:</strong> UoH, Osmania University, MANUU, and EFLU. Strong work often leads to extensions or PhD recommendations.</li>
+          </ul>
+        </article>
+      </div>
+
+      <!-- Track B -->
+      <div class="track-header">
+        <h3>Track B: Core Archaeology, Museums &amp; Archives</h3>
+        <span class="badge badge-amber">Medium- to Long-Term</span>
+      </div>
+      <div class="grid">
+        <article class="card searchable">
+          <div class="card-top">
+            <h4>1. Specialized Diplomas &amp; Heritage Master's</h4>
+            <span class="badge">1–2 Years</span>
+          </div>
+          <ul>
+            <li><strong>ASI PG Diploma in Archaeology (PGDA):</strong> Pt. Deendayal Upadhyaya Institute of Archaeology (Greater Noida). 1-year field training (~15 seats), <strong>~₹8,000/mo stipend</strong> + field allowances. 55% MA (50% reserved), age ≤25 (general, with relaxations). <em>2026–27 exam closed Dec 1, 2026; next cycle ~Oct 2027.</em></li>
+            <li><strong>NAI Diploma in Archives &amp; Records Management:</strong> 1 year, <strong>30 seats</strong> (10 private seats reserved for History PGs). MA History (Modern India post-1750, 50%+), age &lt;30. Fee ₹1,500 + ₹100 app; <strong>10 merit scholarships of ₹3,000/mo</strong>. Opens ~July–August.</li>
+            <li><strong>Osmania Univ + Telangana State Archives:</strong> 1-year PG Diploma in Archival Science &amp; Manuscriptology (Hyderabad).</li>
+            <li><strong>Other:</strong> PG Diploma in Archaeology/Museology (Deccan College, Pune) &amp; MA Museology/Archaeology (Indian Institute of Heritage, Noida — ₹26,000 admission fee incl. ₹10k refundable deposit).</li>
+          </ul>
+          <div class="caveat"><strong>Caveat:</strong> ASI explicitly states the PGDA does not guarantee direct ASI job placement.</div>
+        </article>
+
+        <article class="card searchable">
+          <div class="card-top">
+            <h4>2. Museum, Archival &amp; Archaeology Roles</h4>
+            <span class="badge badge-amber">₹35k–₹40k/mo (Contract)</span>
+          </div>
+          <ul>
+            <li><strong>Roles:</strong> Archival Assistant, Preservation/Conservation Assistant, Museum Technical Assistant, Epigraphist, Cataloger, Assistant Curator, Assistant Archaeologist.</li>
+            <li><strong>ASI Young Archaeologist (ASI-YA):</strong> Contractual under NMMA; MA Archaeology/History (archaeology focus), age &lt;38, <strong>₹40,000/month</strong> consolidated.</li>
+            <li><strong>National Museum:</strong> Unpaid 6–12 wk internships for enrolled students (Summer deadline <strong>Mar 10</strong>; Winter <strong>Oct 10</strong>). Contractual Project Interns / Young Museum Professionals pay <strong>~₹35,000/month</strong>.</li>
+          </ul>
+          <div class="caveat"><strong>Realism check:</strong> Permanent govt posts (SSC Selection Posts, UPSC, autonomous boards) open irregularly with high competition—use internships &amp; project roles as stepping stones.</div>
+        </article>
+
+        <article class="card searchable">
+          <div class="card-top">
+            <h4>3. Cultural Fellowships &amp; Grants</h4>
+            <span class="badge badge-rose">Jan 8 Deadline</span>
+          </div>
+          <ul>
+            <li><strong>India Foundation for the Arts (IFA):</strong> Archives &amp; Museums Programme (AMP) partner calls up to <strong>₹3,00,000</strong> (up to 15 months). <em>Active:</em> <strong>IFA x Kothari’s Patwa Haveli (Jaisalmer)</strong> — deadline <strong>Jan 8, 2027</strong>.</li>
+            <li><strong>ICHR JRF:</strong> 80 fellowships/year; <strong>₹17,600/mo</strong> + ₹16,500/yr contingency (2 yrs); no age limit; Online Test + Interview (<strong>March–April</strong>). <em>Requires active PhD registration.</em></li>
+            <li><strong>Ministry of Culture:</strong> Junior/Senior Fellowships via CCRT (Junior: ages 25–40).</li>
+            <li><strong>Deccan Heritage Foundation:</strong> Deccan Studies Program (field school/internship with Ashoka Univ on Telangana &amp; Karnataka heritage).</li>
+            <li><strong>IGNCA &amp; Sahapedia:</strong> Heritage documentation &amp; digital archiving projects.</li>
+          </ul>
+        </article>
+      </div>
+
+      <!-- Track C -->
+      <div class="track-header">
+        <h3>Track C: Academic &amp; Parallel Tracks</h3>
+        <span class="badge">Exam &amp; Skill Paths</span>
+      </div>
+      <div class="grid">
+        <article class="card searchable">
+          <h4>Academia / Teaching / PhD</h4>
+          <ul>
+            <li><strong>UGC-NET:</strong> Qualifies for Assistant Professor, PhD admission eligibility, and JRF (top scorers).</li>
+            <li><strong>TG-SET (Osmania University):</strong> 55% in MA History (50% BC/SC/ST/PwD/Transgender), no upper age limit, CBT (Paper I + Paper II History: 100 MCQs × 2 marks).</li>
+          </ul>
+        </article>
+        <article class="card searchable">
+          <h4>Digital Archaeology (QGIS) &amp; Public Policy</h4>
+          <ul>
+            <li><strong>Digital Archaeology / GIS:</strong> Learning free <strong>QGIS</strong> software for site mapping and monument inventories stands out in heritage projects.</li>
+            <li><strong>Public Policy &amp; Think Tanks:</strong> Combines BA Economics + MA History for Research Associate roles when paired with <strong>Excel</strong> and analytical writing.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 2 -->
+    <section id="hyderabad">
+      <div class="section-head">
+        <div class="section-num">Section 02</div>
+        <h2>Hyderabad Institutions to Watch</h2>
+        <p class="section-desc">Key local museums, archives, trusts, and universities in and around Hyderabad.</p>
+      </div>
+      <div class="grid">
+        <article class="card searchable">
+          <h4>Salar Jung Museum <span class="badge">Darulshifa</span></h4>
+          <p>Autonomous central museum; hires curators, research/library consultants, and technical staff. Paid Internship Programme (<strong>₹5,000/mo</strong>, 3+ months) ran Jan 1–15 in 2026.</p>
+        </article>
+        <article class="card searchable">
+          <h4>Telangana State Archives (TASA / TSARI) <span class="badge">Tarnaka</span></h4>
+          <p>Houses 43M+ Deccan, Mughal, Asaf Jahi, and colonial records; co-runs the <strong>1-Year PG Diploma in Archival Science &amp; Manuscriptology</strong> with Osmania University and connects with Tagore National Research Fellowships.</p>
+        </article>
+        <article class="card searchable">
+          <h4>Dept. of Heritage Telangana <span class="badge">Gunfoundry</span></h4>
+          <p>Alongside the Telangana State Archaeology Museum (Public Gardens)—state excavations, monument preservation, and museum roles.</p>
+        </article>
+        <article class="card searchable">
+          <h4>Pleach India Foundation <span class="badge">Khajaguda</span></h4>
+          <p>Accepts <strong>open expressions of interest</strong> for archaeologists, historians, and content writers/editors: <a href="mailto:info@pleachindia.org">info@pleachindia.org</a> · <a href="tel:+919959126475">+91 99591 26475</a>.</p>
+        </article>
+        <article class="card searchable">
+          <h4>AKTC &amp; INTACH Hyderabad</h4>
+          <p>Aga Khan Trust for Culture (Qutb Shahi Heritage Park) and INTACH Hyderabad Chapter—heritage conservation, restoration, and documentation projects.</p>
+        </article>
+        <article class="card searchable">
+          <h4>Hyderabad Universities</h4>
+          <p><strong>UoH</strong>, <strong>Osmania University</strong>, <strong>MANUU</strong>, and <strong>EFLU</strong>—monitor recruitment and project pages for ICSSR/ICHR research assistantships.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 3 -->
+    <section id="websites">
+      <div class="section-head">
+        <div class="section-num">Section 03</div>
+        <h2>Key Websites to Bookmark</h2>
+        <p class="section-desc">Institutional recruitment and fellowship pages (many roles never appear on standard job boards).</p>
+      </div>
+
+      <div class="link-group">
+        <h4>Archaeology, Museums, Archives &amp; Heritage</h4>
+        <div class="link-grid">
+          <a class="link-tile searchable" href="https://asi.nic.in" target="_blank" rel="noopener">
+            <div><div class="name">Archaeological Survey of India</div><div class="note">Vacancies, ASI-YA &amp; PGDA admissions</div></div>
+            <div class="domain">asi.nic.in &#8599;</div>
+          </a>
+          <a class="link-tile searchable" href="https://iih.ac.in" target="_blank" rel="noopener">
+            <div><div class="name">Indian Institute of Heritage</div><div class="note">MA Museology / Archaeology</div></div>
+            <div class="domain">iih.ac.in &#8599;</div>
+          </a>
+          <a class="link-tile searchable" href="https://salarjungmuseum.in" target="_blank" rel="noopener">
+            <div><div class="name">Salar Jung Museum</div><div class="note">Careers, Internships &amp; Notifications</div></div>
+            <div class="domain">salarjungmuseum.in &#8599;</div>
+          </a>
+          <a class="link-tile searchable" href="https://culture.gov.in" target="_blank" rel="noopener">
+            <div><div class="name">Ministry of Culture</div><div class="note">Fellowships &amp; project vacancies</div></div>
+            <div class="domain">culture.gov.in &#8599;</div>
+          </a>
+          <a class="link-tile searchable" href="https://www.nationalmuseumindia.gov.in" target="_blank" rel="noopener">
+            <div><div class="name">National Museum, New Delhi</div><div class="note">Internships &amp; project posts</div></div>
+            <div class="domain">nationalmuseumindia.gov.in &#8599;</div>
+          </a>
+          <a class="link-tile searchable" href="http://nationalarchives.nic.in" target="_blank" rel="noopener">
+            <div><div class="name">National Archives of India</div><div class="note">1-year Archives Diploma &amp; vacancies</div></div>
+            <div class="domain">nationalarchives.nic.in &#8599;</div>
+          </a>
+          <a class="link-tile searchable" href="https://www.tgarchives.org" target="_blank" rel="noopener">
+            <div><div class="name">Telangana State Archives</div><div class="note">TASA / TSARI, Tarnaka</div></div>
+            <div class="domain">tgarchives.org &#8599;</div>
+          </a>
+          <a class="link-tile searchable" href="https://tgdtculture.com" target="_blank" rel="noopener">
+            <div><div class="name">Telangana Language &amp; Culture</div><div class="note">State cultural portal</div></div>
+            <div class="domain">tgdtculture.com &#8599;</div>
+          </a>
+          <a class="link-tile searchable" href="https://www.telangana.gov.in" target="_blank" rel="noopener">
+            <div><div class="name">Telangana State Portal</div><div class="note">Official state departments</div></div>
+            <div class="domain">telangana.gov.in &#8599;</div>
+          </a>
+          <a class="link-tile searchable" href="https://indiaifa.org" target="_blank" rel="noopener">
+            <div><div class="name">India Foundation for the Arts</div><div class="note">AMP partner calls</div></div>
+            <div class="domain">indiaifa.org &#8599;</div>
+          </a>
+          <a class="link-tile searchable" href="https://icomosindia.com" target="_blank" rel="noopener">
+            <div><div class="name">ICOMOS India</div><div class="note">Heritage networks &amp; internships</div></div>
+            <div class="domain">icomosindia.com &#8599;</div>
+          </a>
+          <a class="link-tile searchable" href="https://pleachindia.org" target="_blank" rel="noopener">
+            <div><div class="name">Pleach India Foundation</div><div class="note">info@pleachindia.org (Hyderabad)</div></div>
+            <div class="domain">pleachindia.org &#8599;</div>
+          </a>
+          <a class="link-tile searchable" href="https://deccan-heritage-foundation.org" target="_blank" rel="noopener">
+            <div><div class="name">Deccan Heritage Foundation</div><div class="note">Deccan Studies Program</div></div>
+            <div class="domain">deccan-heritage-foundation.org &#8599;</div>
+          </a>
+        </div>
+      </div>
+
+      <div class="link-group">
+        <h4>Fellowships, Library Degrees, Academic Trackers &amp; Job Boards</h4>
+        <div class="link-grid">
+          <a class="link-tile searchable" href="https://inarchcenter.com" target="_blank" rel="noopener">
+            <div><div class="name">InArch Center</div><div class="note">Pan-India excavations, ICSSR &amp; museums</div></div>
+            <div class="domain">inarchcenter.com &#8599;</div>
+          </a>
+          <a class="link-tile searchable" href="https://icssr.org" target="_blank" rel="noopener">
+            <div><div class="name">ICSSR</div><div class="note">Social science research grants &amp; jobs</div></div>
+            <div class="domain">icssr.org &#8599;</div>
+          </a>
+          <a class="link-tile searchable" href="http://www.ichr.ac.in" target="_blank" rel="noopener">
+            <div><div class="name">ICHR</div><div class="note">History JRF, grants &amp; projects</div></div>
+            <div class="domain">ichr.ac.in &#8599;</div>
+          </a>
+          <a class="link-tile searchable" href="https://uohyd.ac.in/careers-uoh/" target="_blank" rel="noopener">
+            <div><div class="name">University of Hyderabad</div><div class="note">Project staff &amp; guest faculty</div></div>
+            <div class="domain">uohyd.ac.in &#8599;</div>
+          </a>
+          <a class="link-tile searchable" href="https://www.osmania.ac.in" target="_blank" rel="noopener">
+            <div><div class="name">Osmania University</div><div class="note">Research recruitments &amp; notices</div></div>
+            <div class="domain">osmania.ac.in &#8599;</div>
+          </a>
+          <a class="link-tile searchable" href="https://telanganaset.org" target="_blank" rel="noopener">
+            <div><div class="name">TG-SET</div><div class="note">Telangana State Eligibility Test</div></div>
+            <div class="domain">telanganaset.org &#8599;</div>
+          </a>
+          <a class="link-tile searchable" href="https://ignouadmission.samarth.edu.in" target="_blank" rel="noopener">
+            <div><div class="name">IGNOU Admissions</div><div class="note">BLIS Jan 2027 open now</div></div>
+            <div class="domain">ignouadmission.samarth.edu.in &#8599;</div>
+          </a>
+          <a class="link-tile searchable" href="https://braou.ac.in" target="_blank" rel="noopener">
+            <div><div class="name">BRAOU</div><div class="note">Distance BLISc in Hyderabad</div></div>
+            <div class="domain">braou.ac.in &#8599;</div>
+          </a>
+          <a class="link-tile searchable" href="https://websitenew.tgpsc.gov.in" target="_blank" rel="noopener">
+            <div><div class="name">TGPSC</div><div class="note">Keep OTR updated</div></div>
+            <div class="domain">websitenew.tgpsc.gov.in &#8599;</div>
+          </a>
+          <a class="link-tile searchable" href="https://www.ncs.gov.in" target="_blank" rel="noopener">
+            <div><div class="name">National Career Service</div><div class="note">Govt &amp; private postings</div></div>
+            <div class="domain">ncs.gov.in &#8599;</div>
+          </a>
+          <a class="link-tile searchable" href="https://in.indeed.com" target="_blank" rel="noopener">
+            <div><div class="name">Indeed India</div><div class="note">Hyderabad &amp; Remote roles</div></div>
+            <div class="domain">in.indeed.com &#8599;</div>
+          </a>
+          <a class="link-tile searchable" href="https://www.naukri.com" target="_blank" rel="noopener">
+            <div><div class="name">Naukri</div><div class="note">SME, Content &amp; Editorial roles</div></div>
+            <div class="domain">naukri.com &#8599;</div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4 -->
+    <section id="routine">
+      <div class="section-head">
+        <div class="section-num">Section 04</div>
+        <h2>Key Deadlines &amp; Weekly Routine</h2>
+        <p class="section-desc">Track upcoming cycles and check off weekly actions (saved automatically in this browser).</p>
+      </div>
+
+      <div class="split">
+        <div class="panel">
+          <h3>Annual Calendar Snapshot</h3>
+          <div class="timeline-item searchable"><div class="date-tag">By Dec 31, 2026</div><div><strong>IGNOU BLIS</strong> Jan 2027 fresh admission <em>(open now)</em></div></div>
+          <div class="timeline-item searchable"><div class="date-tag">~Jan 1–15</div><div><strong>Salar Jung Museum</strong> Internship window <em>(₹5,000/mo, check notifications)</em></div></div>
+          <div class="timeline-item searchable"><div class="date-tag">Jan 8, 2027</div><div><strong>IFA x Kothari’s Patwa Haveli</strong> AMP call <em>(open now)</em></div></div>
+          <div class="timeline-item searchable"><div class="date-tag">March 10</div><div><strong>National Museum</strong> Summer Internship deadline <em>(Oct 10 for Winter)</em></div></div>
+          <div class="timeline-item searchable"><div class="date-tag">March–April</div><div><strong>ICHR JRF</strong> application window <em>(post-PhD registration only)</em></div></div>
+          <div class="timeline-item searchable"><div class="date-tag">July–August</div><div><strong>NAI 1-Year Diploma</strong> in Archives &amp; Records Management</div></div>
+          <div class="timeline-item searchable"><div class="date-tag">~October</div><div><strong>ASI PGDA</strong> admissions <em>(2026–27 cycle closed Dec 1, 2026)</em></div></div>
+        </div>
+
+        <div class="panel">
+          <h3>Weekly Action Checklist</h3>
+          <label class="check-item"><input type="checkbox" data-check="alerts" /><span><strong>Set Indeed &amp; LinkedIn alerts</strong> for targeted strings (below)</span></label>
+          <label class="check-item"><input type="checkbox" data-check="sunday" /><span><strong>15-Min Sunday Check:</strong> ASI, Salar Jung Museum, InArch, ICHR, UoH &amp; Osmania</span></label>
+          <label class="check-item"><input type="checkbox" data-check="explainer" /><span><strong>Write 1 crisp 600-word explainer</strong> (Deccan/Telangana monument or economic history)</span></label>
+          <label class="check-item"><input type="checkbox" data-check="mcqs" /><span><strong>Write 10–15 UPSC/UGC-NET MCQs</strong> in History &amp; Economics with brief explanations</span></label>
+          <label class="check-item"><input type="checkbox" data-check="skills" /><span><strong>1–2 hrs/wk skill prep:</strong> MS Word Track Changes &amp; Chicago/APA <em>or</em> QGIS &amp; Excel</span></label>
+
+          <div class="chips" aria-label="Recommended search strings">
+            <span class="chip">"History Subject Matter Expert"</span>
+            <span class="chip">"Academic Content Writer History"</span>
+            <span class="chip">"Academic Copy Editor"</span>
+            <span class="chip">"Research Assistant" History</span>
+            <span class="chip">"Archivist" OR "Museum" OR "Heritage"</span>
+            <span class="chip">"Assistant Librarian"</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5 -->
+    <section id="leads">
+      <div class="section-head">
+        <div class="section-num">Section 05</div>
+        <h2>Current Leads (Checked Dec 6, 2026 — No Extra Diploma Required)</h2>
+        <p class="section-desc">Verified Hyderabad (plus 1 Remote) openings on Indeed India &amp; Naukri. Apply promptly as job-board posts close quickly.</p>
+      </div>
+
+      <div class="track-header">
+        <h3>Best Fits: Research, Curriculum &amp; SME</h3>
+        <span class="badge badge-teal">Top Priority</span>
+      </div>
+      <div class="grid">
+        <article class="job-card searchable">
+          <div>
+            <h4>Research Associate — Reanin</h4>
+            <div class="job-meta"><span>Hyderabad</span><span>·</span><span>Any Grad/PG</span></div>
+            <p style="margin-top:8px;font-size:0.88rem;color:var(--muted);">Requires <strong>"Basic economics"</strong>, primary/secondary research, and report writing.</p>
+          </div>
+          <a class="apply-btn" href="https://in.indeed.com/viewjob?jk=1918ac3018e898e5" target="_blank" rel="noopener">View on Indeed &#8599;</a>
+        </article>
+
+        <article class="job-card searchable">
+          <div>
+            <h4>Teacher / SME - Social Studies (Class 1–10) — Microansys Analytics</h4>
+            <div class="job-meta"><span>Moosapet / Kukatpally, Hyderabad</span><span>·</span><span>₹2.25–3.0 LPA</span><span>·</span><span>No B.Ed.</span></div>
+            <p style="margin-top:8px;font-size:0.88rem;color:var(--muted);">CBSE/NCERT History, Pol. Sci, Geography &amp; Economics (0–5 yrs; body notes relevant experience).</p>
+          </div>
+          <a class="apply-btn" href="https://www.naukri.com/job-listings-teacher-subject-matter-expert-social-studies-class-1-to-10-microansys-analytics-and-systems-private-limited-hyderabad-0-to-5-years-181126035922" target="_blank" rel="noopener">View on Naukri &#8599;</a>
+        </article>
+
+        <article class="job-card searchable">
+          <div>
+            <h4>Curriculum Developer — Fuzentrix Education</h4>
+            <div class="job-meta"><span>Madhapur, Hyderabad</span><span>·</span><span>₹50k–₹3.0 LPA</span><span>·</span><span>0–1 yr</span></div>
+            <p style="margin-top:8px;font-size:0.88rem;color:var(--muted);">Freshers explicitly encouraged; build curricula, lesson plans, and quizzes.</p>
+          </div>
+          <a class="apply-btn" href="https://www.naukri.com/job-listings-curriculum-developer-fuzentrix-education-hyderabad-0-to-1-years-201126019574" target="_blank" rel="noopener">View on Naukri &#8599;</a>
+        </article>
+
+        <article class="job-card searchable">
+          <div>
+            <h4>Field Researcher (CSR &amp; Social Sector) — Chrysalis Services</h4>
+            <div class="job-meta"><span>Hyderabad / Telangana</span><span>·</span><span>₹750–₹1,000/day</span><span>·</span><span>10-day project</span></div>
+            <p style="margin-top:8px;font-size:0.88rem;color:var(--muted);">MA in social studies/related; freshers qualify; travel/stay arranged. <strong>Telugu required.</strong></p>
+          </div>
+          <a class="apply-btn" href="https://in.indeed.com/viewjob?jk=9b237d2465bcb0d2" target="_blank" rel="noopener">View on Indeed &#8599;</a>
+        </article>
+
+        <article class="job-card searchable">
+          <div>
+            <h4>Subject Matter Experts (PhD / Masters) — Endeavor Academy</h4>
+            <div class="job-meta"><span>Remote India</span><span>·</span><span>0–1 yr</span><span>·</span><span>Humanities / Social Science</span></div>
+            <p style="margin-top:8px;font-size:0.88rem;color:var(--muted);">Authoring educational content and item banks for Humanities &amp; Social Science.</p>
+          </div>
+          <a class="apply-btn" href="https://www.naukri.com/job-listings-subject-matter-experts-phd-masters-endeavor-academy-remote-0-to-1-years-191126505670" target="_blank" rel="noopener">View on Naukri &#8599;</a>
+        </article>
+      </div>
+
+      <div class="track-header">
+        <h3>School Teaching, Content &amp; Editorial (Hyderabad)</h3>
+        <span class="badge">Freshers Eligible</span>
+      </div>
+      <div class="grid">
+        <article class="job-card searchable">
+          <div>
+            <h4>Social Science Teacher — CrimsonLogic</h4>
+            <div class="job-meta"><span>Hayathnagar, Hyderabad</span><span>·</span><span>₹18k–₹22k/mo</span></div>
+            <p style="margin-top:8px;font-size:0.88rem;color:var(--muted);">Freshers qualify (B.Ed. preferred, not mandatory).</p>
+          </div>
+          <a class="apply-btn" href="https://in.indeed.com/viewjob?jk=6036e74402787846" target="_blank" rel="noopener">View on Indeed &#8599;</a>
+        </article>
+
+        <article class="job-card searchable">
+          <div>
+            <h4>Social Teacher — acharyaz pvt ltd</h4>
+            <div class="job-meta"><span>Hyderabad</span><span>·</span><span>₹10k–₹40k/mo</span></div>
+            <p style="margin-top:8px;font-size:0.88rem;color:var(--muted);">Freshers explicitly qualify (B.Ed. preferred, not mandatory).</p>
+          </div>
+          <a class="apply-btn" href="https://in.indeed.com/viewjob?jk=8ed142edcc010db9" target="_blank" rel="noopener">View on Indeed &#8599;</a>
+        </article>
+
+        <article class="job-card searchable">
+          <div>
+            <h4>Content Writer — Ashray Akruti (NGO)</h4>
+            <div class="job-meta"><span>Srinagar Colony, Hyderabad</span><span>·</span><span>0–2 yrs</span></div>
+            <p style="margin-top:8px;font-size:0.88rem;color:var(--muted);">Freshers with strong writing skills can apply; articles, reports &amp; proofreading.</p>
+          </div>
+          <a class="apply-btn" href="https://www.naukri.com/job-listings-content-writer-ashray-akruti-hyderabad-0-to-2-years-261126012008" target="_blank" rel="noopener">View on Naukri &#8599;</a>
+        </article>
+
+        <article class="job-card searchable">
+          <div>
+            <h4>Content Developer — Aeries Technology</h4>
+            <div class="job-meta"><span>Hybrid, Hyderabad</span><span>·</span><span>₹50k–₹3.0 LPA</span><span>·</span><span>0–2 yrs</span></div>
+            <p style="margin-top:8px;font-size:0.88rem;color:var(--muted);">Developing e-learning materials alongside Subject Matter Experts.</p>
+          </div>
+          <a class="apply-btn" href="https://www.naukri.com/job-listings-content-developer-aeries-technology-hyderabad-0-to-2-years-151026016810" target="_blank" rel="noopener">View on Naukri &#8599;</a>
+        </article>
+
+        <article class="job-card searchable">
+          <div>
+            <h4>SOP Writer (AI-Assisted) — One Window Overseas</h4>
+            <div class="job-meta"><span>Ameerpet, Hyderabad</span><span>·</span><span>0–2 yrs</span></div>
+            <p style="margin-top:8px;font-size:0.88rem;color:var(--muted);">Fresher-friendly academic writing &amp; proofreading role.</p>
+          </div>
+          <a class="apply-btn" href="https://in.indeed.com/viewjob?jk=0f464b2273baab28" target="_blank" rel="noopener">View on Indeed &#8599;</a>
+        </article>
+
+        <article class="job-card searchable">
+          <div>
+            <h4>Content Writer — Tasks Expert</h4>
+            <div class="job-meta"><span>Hyderabad</span><span>·</span><span>0–3 yrs</span><span>·</span><span>Any PG</span></div>
+            <p style="margin-top:8px;font-size:0.88rem;color:var(--muted);">Research, article writing, and editing.</p>
+          </div>
+          <a class="apply-btn" href="https://www.naukri.com/job-listings-content-writer-tasks-expert-hyderabad-0-to-3-years-231126500828" target="_blank" rel="noopener">View on Naukri &#8599;</a>
+        </article>
+
+        <article class="job-card searchable">
+          <div>
+            <h4>Content Reviewer — Shell Infotech</h4>
+            <div class="job-meta"><span>Hyderabad</span><span>·</span><span>₹2.25–3.5 LPA</span><span>·</span><span>0–1 yr</span></div>
+            <p style="margin-top:8px;font-size:0.88rem;color:var(--muted);">Freshers qualify; strong English &amp; online research skills.</p>
+          </div>
+          <a class="apply-btn" href="https://www.naukri.com/job-listings-content-reviewer-hyderabad-shell-infotech-hyderabad-0-to-1-years-251126035136" target="_blank" rel="noopener">View on Naukri &#8599;</a>
+        </article>
+      </div>
+
+      <div class="track-header">
+        <h3>LinkedIn Leads (Check Logged-In) &amp; Institutional Snapshot</h3>
+        <span class="badge">Dec 6, 2026</span>
+      </div>
+      <div class="split">
+        <div class="panel searchable">
+          <h3>LinkedIn Leads (Hyderabad)</h3>
+          <ul style="margin:0;padding-left:18px;font-size:0.9rem;">
+            <li><strong>Assistant Manager - Collections &amp; Exhibition</strong> — <em>Mahindra University</em></li>
+            <li><strong>Research Associate - Telangana</strong> — <em>Police Foundation and Institute</em></li>
+            <li><strong>Associate / Senior Associate - Policy</strong> — <em>GRAMA STRATEGY</em></li>
+            <li><strong>Assistant Librarian</strong> — <em>Oakridge International School</em> (check if BLISc/MLISc required)</li>
+          </ul>
+        </div>
+        <div class="panel searchable">
+          <h3>Institutional Status Snapshot</h3>
+          <ul style="margin:0;padding-left:18px;font-size:0.9rem;">
+            <li><strong>Salar Jung Museum:</strong> No current job openings; watch <code>/notifications/</code> around <strong>Jan 1, 2027</strong> for the paid Internship (₹5,000/mo).</li>
+            <li><strong>National Museum &amp; ASI HQ:</strong> No fresh MA History/Archaeology openings live today.</li>
+            <li><strong>University of Hyderabad:</strong> Open Dec 2026 project/JRF posts are STEM-only; check weekly for Social Sciences / History.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Compiled Dec 6, 2026 · Tailored for MA History (BA History &amp; Economics), Hyderabad
+  </footer>
+
+  <script>
+    // Keyword filter
+    const filterInput = document.getElementById('filterInput');
+    const items = document.querySelectorAll('.searchable');
+    filterInput.addEventListener('input', () => {
+      const q = filterInput.value.trim().toLowerCase();
+      items.forEach((el) => {
+        const match = !q || el.textContent.toLowerCase().includes(q);
+        el.classList.toggle('hidden-by-filter', !match);
+      });
+    });
+
+    // Persistent checklist
+    const STORAGE_KEY = 'history_guide_checks_v1';
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+    document.querySelectorAll('[data-check]').forEach((cb) => {
+      const key = cb.getAttribute('data-check');
+      cb.checked = !!saved[key];
+      cb.closest('.check-item').classList.toggle('done', cb.checked);
+      cb.addEventListener('change', () => {
+        saved[key] = cb.checked;
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(saved));
+        cb.closest('.check-item').classList.toggle('done', cb.checked);
+      });
+    });
+  </script>
+</body>
+</html>
